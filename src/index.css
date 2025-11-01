@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+#right::-webkit-scrollbar {
+    width: 12px;
+    background: transparent;
+}
+
+#right::-webkit-scrollbar-thumb {
+    background: rgba(100, 100, 100, 0.3);
+    border-radius: 8px;
+    border: 2px solid transparent;
+    background-clip: padding-box;
+}
+
+#right::-webkit-scrollbar-track {
+    background: transparent;
+}
